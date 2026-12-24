@@ -49,6 +49,7 @@ Navigating long-haul bus routes, domestic airlines, regional transit cards, and 
 - [SKY Airline](https://www.skyairline.com/chile) - Chilean low-cost domestic carrier operating major routes north and south.
 - [JetSMART Chile](https://jetsmart.com/cl/es/) - Ultra-low-cost domestic airline servicing capital cities and regional airports.
 - [Naviera Austral](https://www.navieraaustral.cl/) - Essential ferry route network serving the Chilean fjords, Chiloé, and Northern Patagonia coastal points.
+- [Offroads Chile Rental Terms](https://offroads-chile.web.app/en/4x4-rental/gravel-altitude-argentina/) - Comparison of published terms from 18 Chilean car rental companies on gravel roads, altitude, and crossing into Argentina, with dated sources.
 - [TABSA (Tierra del Fuego Ferries)](https://www.tabsa.cl/) - Ferry operator providing maritime transport across the Strait of Magellan and Fireland channels.
 
 ## Destinations & Regions
