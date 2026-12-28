@@ -1,41 +1,95 @@
-doc "Awesome Name" {
+doc "Awesome Chile Travel" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
+    custom("Awesome Travel", "https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg", "https://github.com/awelist/awesome-travel"),
     custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
     custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
     custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
     custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of resources for traveling in Chile, covering official portals, transport, region guides, national parks, and remote work resources.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
+  | Chile is a dramatic South American destination stretching along a narrow strip between the towering Andes mountains and the Pacific Ocean, encompassing the hyper-arid Atacama Desert and Patagonian fjords. This list is intended for alpine hikers, stargazing enthusiasts, outdoor adventurers, and nature conservationists.
   |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
+  section "Official & Planning" {
+    | Essential official portals, migration services, park reservations, and meteorological tracking for Chile.
     |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+    | - [Chile Travel (Sernatur)](https://chile.travel/en/) - Official tourism board portal detailing regional destinations, entry updates, and activity guides.
+    | - [Servicio Nacional de Migraciones](https://serviciomigraciones.cl/en/home/) - Official immigration portal for entry permits, tourist visas, and border requirements.
+    | - [CONAF - National Forest Corporation](https://www.conaf.cl/) - Federal management authority for Chilean national parks, reserves, and natural monuments.
+    | - [Pases Parques](https://www.pasesparques.cl/) - Official online reservation portal to purchase advance entry passes for national parks across Chile.
+    | - [MeteoChile](https://www.meteochile.gob.cl/) - Official National Meteorological Directorate offering regional weather forecasts and climate advisories.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
+  section "Transportation" {
+    | Navigating long-haul bus routes, domestic airlines, regional transit cards, and ferry systems.
+    |
+    | - [Recorrido.cl](https://www.recorrido.cl/) - Major platform for searching, comparing, and booking long-distance intercity buses throughout Chile.
+    | - [Bip! Card (Red Movilidad)](https://www.red.cl/) - Official transit card system for navigating Santiago's metro network, buses, and suburban trains.
+    | - [LATAM Airlines Chile](https://www.latamairlines.com/cl/es) - National flagship carrier providing high-frequency domestic flights between Santiago and regional hubs.
+    | - [SKY Airline](https://www.skyairline.com/chile) - Chilean low-cost domestic carrier operating major routes north and south.
+    | - [JetSMART Chile](https://jetsmart.com/cl/es/) - Ultra-low-cost domestic airline servicing capital cities and regional airports.
+    | - [Naviera Austral](https://www.navieraaustral.cl/) - Essential ferry route network serving the Chilean fjords, Chiloé, and Northern Patagonia coastal points.
+    | - [TABSA (Tierra del Fuego Ferries)](https://www.tabsa.cl/) - Ferry operator providing maritime transport across the Strait of Magellan and Fireland channels.
+  }
+
+  section "Destinations & Regions" {
+    section "Santiago & Central Valley" {
+      | - [Santiago Turismo](https://www.santiagoturismo.cl/) - Official municipal tourism site for Santiago, detailing cultural districts, historic sites, and urban parks.
+      | - [Metro de Santiago](https://www.metro.cl/) - Official subway guide, network map, and trip planner for the capital city.
+    }
+
+    section "Atacama & North" {
+      | - [San Pedro de Atacama Tourism](https://www.sanpedroatacama.org/) - Guide to exploring the high-altitude desert, salt flats, geysers, and astronomical observatories.
+      | - [Arica y Parinacota Travel](https://www.arica.cl/) - Visitor guide for Northern coastal border regions, Lauca National Park, and ancient Chinchorro mummies.
+    }
+
+    section "Valparaíso & Coast" {
+      | - [Valparaíso Travel Guide](https://www.vlpo.cl/) - Portal for exploring the UNESCO-listed historic port city, funicular elevators, and street art hills.
+    }
+
+    section "Lakes & Volcanoes" {
+      | - [Pucón Tourism](https://www.chile.travel/en/where-to-go/forests-lakes-and-volcanoes/pucon/) - Official region hub for adventure sports, Villarrica Volcano treks, and thermal hot springs.
+      | - [Chiloé Island Guide](https://www.chiloe.cl/) - Cultural travel portal for exploring wooden churches, stilt houses (palafitos), and island traditions.
+    }
+
+    section "Patagonia & Carretera Austral" {
+      | - [Torres del Paine National Park Guide](https://www.torresdelpaine.cl/) - Visitor portal for trekking the W Circuit and O Circuit in Southern Patagonia.
+      | - [Carretera Austral Official Guide](https://www.carreteraaustral.cl/) - Comprehensive road trip planner for driving Chile's iconic Southern Highway through Aysén.
+    }
+
+    section "Rapa Nui (Easter Island)" {
+      | - [Rapa Nui National Park (CONAF)](https://www.conaf.cl/parques/parque-nacional-rapa-nui/) - Official park entrance rules, accredited guide requirements, and Moai site conservation protocols.
     }
   }
 
+  section "Digital Nomad & Remote Work" {
+    | Resources for long-term travelers, remote workers, and extended stays.
+    |
+    | - [InvestChile - Nomad & Tech Visas](https://investchile.gob.cl/) - Government economic agency providing guidance on foreign worker entry, tech startup visas, and residency pathways.
+    | - [Santiago Remote Work Hubs](https://www.startupchile.org/) - Innovation and incubator platform hosting coworking resources and community events in Santiago.
+  }
+
+  section "Safety & Nature Regulations" {
+    | Practical recommendations on high-altitude travel, volcanic alerts, seismic safety, and leave-no-trace outdoor rules.
+    |
+    | - [SENAPRED (National Disaster Prevention Authority)](https://senapred.cl/) - Official emergency agency broadcasting real-time alerts on seismic, tsunami, and volcanic activity.
+    | - [SAG Entry Requirements (Agricultural Inspection)](https://www.sag.gob.cl/) - Official agricultural clearance procedures for declaring organic goods and food items at all Chilean border crossings.
+  }
+
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - [awesome-travel](https://github.com/awelist/awesome-travel)
+    | - [awesome-argentina-travel](https://github.com/awelist/awesome-argentina-travel)
+    | - [awesome-australia-travel](https://github.com/awelist/awesome-australia-travel)
+    | - [awesome-brazil-travel](https://github.com/awelist/awesome-brazil-travel)
+    | - [awesome-peru-travel](https://github.com/awelist/awesome-peru-travel)
+    | - [awesome-uruguay-travel](https://github.com/awelist/awesome-uruguay-travel)
   }
 
   section "Contribute" {
@@ -46,16 +100,5 @@ doc "Awesome Name" {
 
   section "License" {
     | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
   }
 }
